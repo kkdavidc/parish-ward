@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parish Community</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fa;
+}
+
+header {
+  background: linear-gradient(135deg, #2c3e50, #4ca1af);
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+nav {
+  background: #34495e;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+iframe {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #27ae60;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🙏 Parish Community</h1>
+  <p>Growing Together in Faith & Fellowship</p>
+</header>
+
+<nav>
+  <a href="#signup">Prayer Signup</a>
+  <a href="#calendar">Events</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#parish">Parish</a>
+</nav>
+
+<div class="container">
+
+<!-- SIGNUP -->
+<section id="signup" class="section">
+  <h2>🙏 Monthly Prayer Sign-Up</h2>
+  <div class="card">
+    <iframe src="YOUR_FORM_EMBED" height="400"></iframe>
+    <a href="YOUR_FORM_LINK" target="_blank" class="button">Open Full Form</a>
+  </div>
+</section>
+
+<!-- CALENDAR -->
+<section id="calendar" class="section">
+  <h2>📅 Parish Events Calendar</h2>
+  <div class="card">
+    <iframe src="YOUR_CALENDAR_EMBED" height="500"></iframe>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="section">
+  <h2>📸 Community Moments</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1507692049790-de58290a4334">
+    <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df">
+    <img src="https://images.unsplash.com/photo-1519491050282-cf00c82424b4">
+    <img src="https://images.unsplash.com/photo-1496317899792-9d7dbcd928a1">
+  </div>
+</section>
+
+<!-- PARISH -->
+<section id="parish" class="section">
+  <h2>⛪ Main Parish</h2>
+  <div class="card">
+    <p>Visit our main parish website for mass timings and announcements.</p>
+    <a href="YOUR_PARISH_LINK" target="_blank" class="button">Visit Parish Website</a>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  <p>© 2026 Parish Community | Jesus, I trust in You 🙏</p>
+</footer>
+
+</body>
+</html>
